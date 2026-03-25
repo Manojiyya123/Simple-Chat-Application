@@ -1,0 +1,9 @@
+/node_modules
+/vendor
+.env
+.env.local
+.env.*.local
+storage/logs/
+bootstrap/cache/
+.DS_Store
+*.log

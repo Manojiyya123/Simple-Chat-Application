@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>@yield('title', 'Chat App')</title>
+    <link rel="stylesheet" href="{{ asset('css/app.css') }}">
     <style>
         * {
             margin: 0;
@@ -169,6 +170,30 @@
             color: #721C24;
             font-size: 0.85rem;
             margin-top: 0.25rem;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .navbar {
+                padding: 0.75rem 1rem;
+            }
+
+            .navbar .logo {
+                font-size: 1.2rem;
+            }
+
+            .auth-form {
+                margin: 1rem;
+                padding: 1.5rem;
+            }
+
+            .form-group input {
+                padding: 0.6rem;
+            }
+
+            .btn-primary {
+                padding: 0.6rem;
+            }
         }
 
         @yield('styles')

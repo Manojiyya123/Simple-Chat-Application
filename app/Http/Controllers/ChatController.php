@@ -93,7 +93,7 @@ class ChatController extends Controller
         $user = User::findOrFail($userId);
         $messages = auth()->user()->getConversationWith($user->id);
 
-        return view('chat.conversation', [
+        return view('chat.conversation-partial', [
             'user' => $user,
             'messages' => $messages,
         ]);
